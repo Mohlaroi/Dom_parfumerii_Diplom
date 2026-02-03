@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | Дом Парфюмерии - купить оригинальные духи</title>
+    <meta name="description" content="Каталог оригинальных духов. Нишевая парфюмерия, арабские духи, масла на разлив. Доставка по России.">
+    <meta property="og:title" content="Каталог духов | Дом Парфюмерии">
+    <meta property="og:description" content="Оригинальные духи из Дубая и Европы">
+    <meta property="og:image" content="images/catalog-hero.jpg">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка навигации...</div>
+    <main class="catalog-main">
+        <div class="container">
+            <div class="catalog-header">
+                <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span class="current">Каталог</span></div>
+                <h1 class="catalog-title">Товары</h1>
+                <div class="catalog-controls">
+                    <button class="filter-toggle" id="filterToggle"><span>Показать фильтры</span></button>
+                    <div class="sort-control">
+                        <select id="sortSelect" class="sort-select">
+                            <option value="featured">По умолчанию</option>
+                            <option value="price-asc">Цена: по возрастанию</option>
+                            <option value="price-desc">Цена: по убыванию</option>
+                            <option value="name-asc">Название: А-Я</option>
+                            <option value="name-desc">Название: Я-А</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="active-filters" id="activeFilters"></div>
+            <div class="catalog-content">
+                <div class="filters-modal" id="filtersModal">
+                    <div class="modal-overlay"></div>
+                    <div class="modal-content">
+                        <div class="modal-header"><h3>Фильтры</h3><button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button></div>
+                        <div class="modal-body">
+                            <div class="filter-group"><h4>Категории</h4>
+                                <div class="filter-options">
+                                    <label class="filter-option"><input type="checkbox" name="category" value="women"><span class="checkmark"></span><span class="option-text">Женские духи</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="men"><span class="checkmark"></span><span class="option-text">Мужские духи</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="unisex"><span class="checkmark"></span><span class="option-text">Унисекс</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="niche"><span class="checkmark"></span><span class="option-text">Нишевые</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="arabic"><span class="checkmark"></span><span class="option-text">Арабские</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="oils"><span class="checkmark"></span><span class="option-text">Масла на разлив</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="accessories"><span class="checkmark"></span><span class="option-text">Аксессуары</span></label>
+                                </div>
+                            </div>
+                            <div class="filter-group"><h4>Бренды</h4><div class="filter-options"></div></div>
+                            <div class="filter-group"><h4>Спецпредложения</h4>
+                                <div class="filter-options">
+                                    <label class="filter-option"><input type="checkbox" name="category" value="new"><span class="checkmark"></span><span class="option-text">Новинки</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="bestseller"><span class="checkmark"></span><span class="option-text">Хиты продаж</span></label>
+                                    <label class="filter-option"><input type="checkbox" name="category" value="sale"><span class="checkmark"></span><span class="option-text">Распродажа</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer"><button class="btn-clear" id="clearFilters">Очистить все</button><button class="btn-apply" id="applyFilters">Применить фильтры</button></div>
+                    </div>
+                </div>
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </div>
+    </main>
+    <div id="footer-placeholder">Загрузка футера...</div>
+    <script src="js/cart.js" defer></script>
+    <script src="js/favorites.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/include.js"></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
