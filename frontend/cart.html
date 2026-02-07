@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | Дом Парфюмерии</title>
+    <meta name="description" content="Ваша корзина в Доме Парфюмерии. Оригинальные духи, нишевая парфюмерия.">
+    <meta property="og:title" content="Корзина | Дом Парфюмерии">
+    <meta property="og:description" content="Оформите заказ на оригинальные духи">
+    <meta property="og:image" content="images/cart-hero.jpg">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка навигации...</div>
+    <main class="cart-main">
+        <div class="container">
+            <div class="cart-header">
+                <h1 class="cart-title">Корзина</h1>
+                <div class="cart-steps"><span class="step active">Корзина</span><span class="step">Оформление</span><span class="step">Заказ оформлен</span></div>
+            </div>
+            <div class="cart-content" id="cartContent">
+                <div class="cart-empty" id="cartEmpty" style="display: none;">
+                    <div class="empty-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <h2>Ваша корзина пуста</h2>
+                    <p>Похоже, вы еще не выбрали ни одного аромата. Откройте для себя мир парфюмерии в нашем каталоге.</p>
+                    <a href="catalog.html" class="btn-primary">Перейти в каталог</a>
+                </div>
+                <div class="cart-with-items" id="cartWithItems">
+                    <div class="cart-items">
+                        <div class="cart-items-header"><div class="col-product">Товар</div><div class="col-price">Цена</div><div class="col-quantity">Количество</div><div class="col-total">Итого</div><div class="col-remove"></div></div>
+                        <div id="cartItemsList"></div>
+                    </div>
+                    <div class="cart-summary">
+                        <div class="promo-section">
+                            <div class="promo-input-group"><input type="text" id="promoCode" placeholder="Введите промокод" autocomplete="off"><button id="applyPromoBtn" class="btn-promo">Применить</button></div>
+                            <div id="promoMessage" class="promo-message"></div>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row"><span>Товары (<span id="totalItems">0</span>)</span><span id="subtotal">0 ₽</span></div>
+                        <div class="summary-row discount-row" id="discountRow" style="display: none;"><span>Скидка</span><span id="discount">0 ₽</span></div>
+                        <div class="summary-row"><span>Доставка</span><span id="deliveryCost">Рассчитывается при оформлении</span></div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row total"><span>Итого к оплате</span><span id="totalPrice">0 ₽</span></div>
+                        <button class="btn-checkout" id="checkoutBtn">Оформить заказ</button>
+                        <div class="payment-methods"><span>Принимаем к оплате:</span><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-mir"></i><i class="fab fa-apple-pay"></i><i class="fab fa-google-pay"></i></div>
+                    </div>
+                </div>
+            </div>
+            <section class="cart-recommendations">
+                <h2>Вам также может понравиться</h2>
+                <div class="recommendations-grid" id="recommendationsGrid"></div>
+            </section>
+        </div>
+    </main>
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-content">
+                <div class="modal-header"><h2>Оформление заказа</h2></div>
+                <div class="modal-body">
+                    <form id="checkoutForm">
+                        <div class="form-row"><div class="form-group"><label for="checkoutName">Имя *</label><input type="text" id="checkoutName" required></div><div class="form-group"><label for="checkoutPhone">Телефон *</label><input type="tel" id="checkoutPhone" required></div></div>
+                        <div class="form-group"><label for="checkoutEmail">Email *</label><input type="email" id="checkoutEmail" required></div>
+                        <div class="form-group"><label for="checkoutAddress">Адрес доставки *</label><textarea id="checkoutAddress" rows="3" required></textarea></div>
+                        <div class="form-group"><label for="checkoutComment">Комментарий к заказу</label><textarea id="checkoutComment" rows="3"></textarea></div>
+                        <div class="payment-section">
+                            <h3>Способ оплаты</h3>
+                            <div class="payment-options">
+                                <label class="payment-option"><input type="radio" name="payment" value="card" checked><span>Банковской картой онлайн</span><div class="payment-icons"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-mir"></i></div></label>
+                                <label class="payment-option"><input type="radio" name="payment" value="sbp"><span>СБП (Система быстрых платежей)</span></label>
+                                <label class="payment-option"><input type="radio" name="payment" value="cash"><span>Наличными при получении</span></label>
+                            </div>
+                        </div>
+                        <div class="form-group"><label class="checkbox-label"><input type="checkbox" id="checkoutAgreement" required><span>Я согласен на обработку персональных данных и принимаю условия оферты</span></label></div>
+                        <button type="submit" class="btn-primary btn-submit">Подтвердить заказ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer-placeholder">Загрузка футера...</div>
+    <script src="js/cart.js" defer></script>
+    <script src="js/favorites.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/include.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
