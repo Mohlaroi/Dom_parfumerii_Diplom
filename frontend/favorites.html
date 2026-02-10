@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное | Дом Парфюмерии</title>
+    <meta name="description" content="Ваши любимые ароматы в Доме Парфюмерии">
+    
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Избранное | Дом Парфюмерии">
+    <meta property="og:description" content="Ваши любимые ароматы">
+    <meta property="og:image" content="images/favorites-hero.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/favorites.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка навигации...</div>
+
+    <main class="favorites-main">
+        <div class="container">
+            <div class="favorites-header">
+                <h1 class="favorites-title">Избранное</h1>
+                <p class="favorites-subtitle">Ваши любимые ароматы, собранные в одном месте</p>
+            </div>
+
+            <div class="favorites-empty" id="favoritesEmpty" style="display: none;">
+                <div class="empty-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h2>В избранном пока пусто</h2>
+                <p>Добавляйте понравившиеся ароматы, чтобы не потерять их</p>
+                <a href="catalog.html" class="btn-primary">Перейти в каталог</a>
+            </div>
+
+            <div class="favorites-grid" id="favoritesGrid">
+                <!-- Товары будут загружены динамически -->
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder">Загрузка футера...</div>
+
+    <script src="js/cart.js" defer></script>
+    <script src="js/favorites.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/include.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
