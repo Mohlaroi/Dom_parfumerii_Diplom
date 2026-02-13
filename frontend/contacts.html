@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Дом Парфюмерии в Ростове-на-Дону - адреса магазинов, телефоны</title>
+    <meta name="description" content="Контакты магазина Дом Парфюмерии в Ростове-на-Дону. 3 магазина: Люльшенко 19/4, Соколова 52А, Космонавтов 2/2. Телефон: +7 (938) 105-00-16">
+    <meta property="og:title" content="Контакты | Дом Парфюмерии">
+    <meta property="og:description" content="3 магазина в Ростове-на-Дону. Оригинальные духи из Дубая">
+    <meta property="og:image" content="images/contacts-hero.jpg">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacts.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="css/general.css">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка навигации...</div>
+    <section class="page-hero contact-hero">
+        <div class="hero-image" style="background-image: url('images/slide2.webp');"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="page-title">Свяжитесь с нами</h1>
+                <p class="page-subtitle">Мы всегда рады помочь вам найти идеальный аромат</p>
+            </div>
+        </div>
+    </section>
+    <main class="contact-content">
+        <section class="contact-info-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-details">
+                        <h2>Контактная информация</h2>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-text">
+                                <h3>Телефон</h3>
+                                <a href="tel:+79001331616" class="contact-link">+7 (900) 133-16-16</a>
+                                <p>Ежедневно с 10:00 до 21:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <a href="mailto:info@dome-parfumerii.ru" class="contact-link">info@dome-parfumerii.ru</a>
+                                <p>Для заказов и вопросов</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div class="contact-text">
+                                <h3>Часы работы</h3>
+                                <p><strong>Пн-Вс:</strong> 10:00 - 21:00</p>
+                                <p>Без выходных и перерывов</p>
+                            </div>
+                        </div>
+                        <div class="social-contact">
+                            <h3>Мы в социальных сетях</h3>
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com/maslianye.duhi777?igsh=dXFuYWh2ems5cDJ6" class="social-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i><span>@maslianye.duhi777</span>
+                                </a>
+                                <a href="https://m.vk.com/didodoev" class="social-link" aria-label="VK">
+                                    <i class="fab fa-vk"></i><span>vk.com/didodoev</span>
+                                </a>
+                                <a href="https://t.me/maslianye" class="social-link" aria-label="Telegram">
+                                    <i class="fab fa-telegram"></i><span>@maslianye</span>
+                                </a>
+                                <a href="https://api.whatsapp.com/send?phone=79001331616" class="social-link" aria-label="WhatsApp">
+                                    <i class="fab fa-whatsapp"></i><span>+7 (900) 133-16-16</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <h2>Напишите нам</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Имя *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Тема</label>
+                                <select id="subject" name="subject">
+                                    <option value="">Выберите тему</option>
+                                    <option value="order">Вопрос по заказу</option>
+                                    <option value="product">Вопрос о товаре</option>
+                                    <option value="wholesale">Оптовый заказ</option>
+                                    <option value="cooperation">Сотрудничество</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent">Я согласен на обработку персональных данных</label>
+                            </div>
+                            <button type="submit" class="submit-btn">Отправить сообщение</button>
+                            <div class="form-success" id="formSuccess" style="display: none;">
+                                <i class="fas fa-check-circle"></i>
+                                <p>Сообщение отправлено! Мы свяжемся с вами в ближайшее время.</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stores-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Наши магазины в Ростове</h2>
+                    <p class="section-subtitle">Приходите в гости, почувствуйте атмосферу Дома Парфюмерии</p>
+                </div>
+                <div class="stores-grid">
+                    <div class="store-card">
+                        <div class="store-image">
+                            <img src="images/location.webp" alt="Магазин на Лелюшенко" loading="lazy">
+                        </div>
+                        <div class="store-info">
+                            <h3>Основной магазин</h3>
+                            <div class="store-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <p class="address-title">ул. Лелюшенко, 19/4</p>
+                                    <p class="address-detail">Ростов-на-Дону</p>
+                                </div>
+                            </div>
+                            <div class="store-details">
+                                <p><i class="fas fa-clock"></i> <strong>Часы работы:</strong> 07:00 - 17:00</p>
+                                <p><i class="fas fa-phone"></i> <strong>Телефон:</strong> +7 (900) 133-16-16</p>
+                                <p><i class="fas fa-info-circle"></i> Самый большой ассортимент, включая оптовые партии</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="store-card">
+                        <div class="store-image">
+                            <img src="images/location.webp" alt="Магазин на Соколова" loading="lazy">
+                        </div>
+                        <div class="store-info">
+                            <h3>Магазин на Соколова</h3>
+                            <div class="store-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <p class="address-title">пр. Соколова, 52А</p>
+                                    <p class="address-detail">Ростов-на-Дону</p>
+                                </div>
+                            </div>
+                            <div class="store-details">
+                                <p><i class="fas fa-clock"></i> <strong>Часы работы:</strong> 11:00 - 21:00</p>
+                                <p><i class="fas fa-phone"></i> <strong>Телефон:</strong> +7 (918) 553-73-05</p>
+                                <p><i class="fas fa-info-circle"></i> Уютный бутик с акцентом на нишевую парфюмерию</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="store-card">
+                        <div class="store-image">
+                            <img src="images/location.webp" alt="Магазин в фуд-корте" loading="lazy">
+                        </div>
+                        <div class="store-info">
+                            <h3>Dubai Perfume в фуд-корте</h3>
+                            <div class="store-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <p class="address-title">пр. Космонавтов, 2/2</p>
+                                    <p class="address-detail">ТЦ "Космос", фуд-корт, 1 этаж</p>
+                                </div>
+                            </div>
+                            <div class="store-details">
+                                <p><i class="fas fa-clock"></i> <strong>Часы работы:</strong> 10:00 - 22:00</p>
+                                <p><i class="fas fa-phone"></i> <strong>Телефон:</strong> +7 (938) 105-00-16</p>
+                                <p><i class="fas fa-info-circle"></i> Магазин внутри фуд-корта, удобная парковка</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+`       <section class="test-banner">
+            <div class="container">
+                <div class="test-banner-content">
+                    <div class="test-banner-text">
+                        <h3>Не можете определиться с ароматом?</h3>
+                        <p>Пройдите наш тест и получите персональные рекомендации</p>
+                    </div>
+                    <div class="cta-button-con">   
+                        <a href="test.html" class="cta-button secondary">Пройти тест <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Мы на карте</h2>
+                </div>
+                <div class="map-container">
+                    <div id="yandex-map" class="yandex-map" style="width: 100%; height: 400px;"></div>
+                    <div class="map-legend">
+                        <h3>Наши магазины:</h3>
+                        <div class="legend-item" data-lat="47.2453" data-lon="39.7123" data-index="0">
+                            <span class="legend-marker marker-1"></span>
+                            <span>ул. Лелюшенко, 19/4</span>
+                        </div>
+                        <div class="legend-item" data-lat="47.2345" data-lon="39.7012" data-index="1">
+                            <span class="legend-marker marker-2"></span>
+                            <span>пр. Соколова, 52А</span>
+                        </div>
+                        <div class="legend-item" data-lat="47.2567" data-lon="39.7234" data-index="2">
+                            <span class="legend-marker marker-3"></span>
+                            <span>пр. Космонавтов, 2/2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Часто задаваемые вопросы</h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Как узнать, оригинальные ли духи?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Все духи в нашем магазине — 100% оригиналы с полным пакетом документов. Мы работаем напрямую с поставщиками из Дубая. Каждый флакон имеет сертификаты соответствия и маркировку "Честный знак".</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Можно ли заказать доставку?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да, мы осуществляем доставку по Ростову-на-Дону и по всей России. Стоимость и сроки доставки зависят от вашего местоположения. Подробности уточняйте по телефону.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Есть ли у вас парковка?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>У магазина на ул. Лелюшенко есть бесплатная парковка. У магазина на пр. Соколова — парковочные места вдоль проспекта. У магазина в ТЦ "Космос" — общая парковка торгового центра.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Можно ли создать свой аромат?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да! Во всех магазинах мы предлагаем услугу создания индивидуального аромата из высококачественных масел. Наш парфюмер поможет вам подобрать и смешать ноты по вашему вкусу.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder">Загрузка футера...</div>
+
+    <script src="js/cart.js" defer></script>
+    <script src="js/favorites.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/include.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contacts.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>
