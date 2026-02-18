@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест для подбора аромата | Дом Парфюмерии</title>
+    <meta name="description" content="Пройдите тест и узнайте, какие духи подходят именно вам. Персональные рекомендации от экспертов.">
+    <meta property="og:title" content="Тест для подбора аромата | Дом Парфюмерии">
+    <meta property="og:description" content="Узнайте, какие духи идеально вам подходят">
+    <meta property="og:image" content="images/test-hero.jpg">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/test.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка навигации...</div>
+
+    <section class="test-hero">
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="page-title">Найдите свой аромат</h1>
+                <p class="page-subtitle">Ответьте на 5 вопросов и получите персональные рекомендации</p>
+                <div class="test-progress">
+                    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+                    <div class="progress-text"><span id="currentQuestion">0</span> из <span id="totalQuestions">5</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="test-content">
+        <div class="container">
+            <div class="test-container">
+                <div class="test-intro" id="testIntro">
+                    <div class="intro-content">
+                        <h2>Как это работает?</h2>
+                        <p>Наш алгоритм подберет идеальный аромат на основе ваших предпочтений.</p>
+                        <div class="benefits-list">
+                            <div class="benefit-item"><i class="fas fa-check-circle"></i><span>Узнать свой парфюмерный тип</span></div>
+                            <div class="benefit-item"><i class="fas fa-check-circle"></i><span>Получить персональные рекомендации</span></div>
+                            <div class="benefit-item"><i class="fas fa-check-circle"></i><span>Сэкономить время на поиске</span></div>
+                            <div class="benefit-item"><i class="fas fa-check-circle"></i><span>Получить промокод на скидку</span></div>
+                        </div>
+                        <button class="start-test-btn" id="startTestBtn">Начать тест <i class="fas fa-arrow-right"></i></button>
+                        <p class="test-note">Тест займет не более 3 минут</p>
+                    </div>
+                </div>
+                <div class="questions-container" id="questionsContainer" style="display:none"></div>
+                <div class="test-results" id="testResults" style="display:none"></div>
+            </div>
+
+            <aside class="test-sidebar">
+                <div class="sidebar-card"><h3>Ваш результат</h3><div class="result-placeholder" id="resultPlaceholder"><p>Пройдите тест, чтобы увидеть рекомендации</p></div></div>
+                <div class="sidebar-card"><h3>Как использовать результаты?</h3><ul class="tips-list"><li>Придите в магазин с результатом</li><li>Протестируйте рекомендованные ароматы</li><li>Получите скидку 10%</li><li>Задайте вопросы экспертам</li></ul></div>
+                <div class="sidebar-card"><h3>Наши магазины</h3><div class="store-mini"><p><i class="fas fa-map-marker-alt"></i> ул. Лелюшенко, 19/4 (07:00-17:00)</p><p><i class="fas fa-map-marker-alt"></i> пр. Космонавтов, 2/2 (10:00-21:00)</p><p><i class="fas fa-map-marker-alt"></i> пр. Соколова, 52А (11:00-20:00)</p></div></div>
+            </aside>
+        </div>
+    </main>
+
+    <div id="footer-placeholder">Загрузка футера...</div>
+
+    <script src="js/main.js"></script>
+    <script src="js/test.js"></script>
+    <script src="js/include.js" defer></script>
+</body>
+</html>
