@@ -1,0 +1,103 @@
+{
+  "QE8WSYNB": {
+    "discount": 10,
+    "valid_until": "2026-06-27T22:13:38.083082",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-04-20T22:13:38.083108"
+  },
+  "04QI6RP4": {
+    "discount": 10,
+    "valid_until": "2026-06-17T22:20:29.300065",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T22:20:29.300084"
+  },
+  "CDSEQNIA": {
+    "discount": 10,
+    "valid_until": "2026-06-17T22:49:49.604034",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T22:49:49.604056"
+  },
+  "AIJJZ4J0": {
+    "discount": 10,
+    "valid_until": "2026-06-17T22:52:41.399560",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T22:52:41.399586"
+  },
+  "5LN9C2RI": {
+    "discount": 10,
+    "valid_until": "2026-05-17T22:56:48.125360",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T22:56:48.125396"
+  },
+  "WM6KZABR": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:01:45.636081",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T23:01:45.636102"
+  },
+  "C0YG2LAL": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:03:19.361962",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T23:03:19.361989"
+  },
+  "21OFBNNM": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:05:57.250155",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T23:05:57.250182"
+  },
+  "KD5JPWVH": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:45:46.659597",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-10T23:45:46.659615"
+  },
+  "1Y1IJOHC": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:48:16.464416",
+    "used": true,
+    "used_by": "anonymous",
+    "created_at": "2026-05-10T23:48:16.464443",
+    "used_at": "2026-05-10T23:48:27.222721"
+  },
+  "6W0CLZO5": {
+    "discount": 10,
+    "valid_until": "2026-05-17T23:48:43.111145",
+    "used": true,
+    "used_by": "anonymous",
+    "created_at": "2026-05-10T23:48:43.111164",
+    "used_at": "2026-05-10T23:48:51.447525"
+  },
+  "61ZW3L5K": {
+    "discount": 10,
+    "valid_until": "2026-05-18T00:20:00.955819",
+    "used": true,
+    "used_by": "anonymous",
+    "created_at": "2026-05-11T00:20:00.955883",
+    "used_at": "2026-05-11T00:20:27.485003"
+  },
+  "TWKDOHUP": {
+    "discount": 10,
+    "valid_until": "2026-05-18T00:21:55.358910",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-11T00:21:55.358953"
+  },
+  "ID9NXBKA": {
+    "discount": 10,
+    "valid_until": "2026-05-18T00:23:23.496220",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-05-11T00:23:23.496250"
+  }
+}
