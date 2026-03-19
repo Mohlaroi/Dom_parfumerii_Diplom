@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | Дом Парфюмерии</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/general.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="admin-container">
+        <div class="admin-header"><h1>Административная панель</h1><a href="/admin/logout" class="logout-btn">Выйти</a></div>
+        <div class="admin-tabs">
+            <button class="tab-btn active" data-tab="products">Товары</button>
+            <button class="tab-btn" data-tab="orders">Заказы</button>
+            <button class="tab-btn" data-tab="add">+ Добавить товар</button>
+        </div>
+        <div id="tab-products" class="tab-content active"><div class="products-grid" id="products-list"><div class="empty-state"><i class="fas fa-box-open"></i><p>Загрузка товаров...</p></div></div></div>
+        <div id="tab-orders" class="tab-content">
+            <table class="orders-table"><thead><tr><th>ID</th><th>Клиент</th><th>Телефон</th><th>Email</th><th>Сумма</th><th>Статус</th><th>Дата</th></tr></thead>
+            <tbody id="orders-list"><tr><td colspan="7" class="empty-state">Загрузка заказов...</td></tr></tbody></table>
+        </div>
+        <div id="tab-add" class="tab-content">
+            <div class="admin-form">
+                <h3>Добавление нового товара</h3>
+                <form id="addProductForm">
+                    <div class="form-row"><div class="form-group"><label>Название *</label><input type="text" id="name" required></div><div class="form-group"><label>Бренд *</label><input type="text" id="brand" required></div><div class="form-group"><label>Цена *</label><input type="number" id="price" required></div></div>
+                    <div class="form-row"><div class="form-group"><label>Путь к фото</label><input type="text" id="image" placeholder="images/products/...jpg"></div><div class="form-group"><label>Объем</label><input type="text" id="volume" placeholder="100ml"></div></div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Пол</label><select id="gender"><option value="">Не выбран</option><option value="women">Женские</option><option value="men">Мужские</option><option value="unisex">Унисекс</option></select></div>
+                        <div class="form-group"><label>Тип</label><select id="type"><option value="">Не выбран</option><option value="niche">Нишевые</option><option value="arabic">Арабские</option><option value="oils">Масла</option><option value="accessories">Аксессуары</option></select></div>
+                        <div class="form-group"><label>Тег</label><select id="tag"><option value="">Нет</option><option value="new">Новинка</option><option value="bestseller">Хит продаж</option><option value="sale">Распродажа</option></select></div>
+                    </div>
+                    <div class="form-group"><label>Описание аромата</label><textarea id="description" rows="3" placeholder="Краткое описание аромата..."></textarea></div>
+                    <div class="form-row"><div class="form-group"><label>Верхние ноты</label><textarea id="top_notes" rows="2" placeholder="Бергамот, мандарин, розовый перец"></textarea></div><div class="form-group"><label>Ноты сердца</label><textarea id="heart_notes" rows="2" placeholder="Иланг-иланг, жасмин, роза"></textarea></div><div class="form-group"><label>Базовые ноты</label><textarea id="base_notes" rows="2" placeholder="Ваниль, мускус, сандал"></textarea></div></div>
+                    <button type="submit" class="submit-btn">Добавить товар</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div id="editModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeEditModal()"><i class="fas fa-times"></i></button>
+            <h3 style="margin-bottom:20px">Редактирование товара</h3>
+            <form id="editForm"><input type="hidden" id="edit_id">
+                <div class="form-row"><div class="form-group"><label>Название</label>
+                    <input type="text" id="edit_name"></div>
+                    <div class="form-group"><label>Бренд</label>
+                        <input type="text" id="edit_brand"></div>
+                        <div class="form-group"><label>Цена</label>
+                            <input type="number" id="edit_price"></div></div>
+                            <div class="form-group"><label>Путь к фото</label>
+                                <input type="text" id="edit_image"></div>
+                                <div class="form-group"><label>Объем</label>
+                                    <input type="text" id="edit_volume"></div>
+                                    <div class="form-group"><label>Описание</label>
+                                        <textarea id="edit_description" rows="3"></textarea>
+                                    </div><button type="submit" class="submit-btn">Сохранить изменения</button></form></div></div>
+    <div id="footer-placeholder"></div>
+    <script src="/js/include.js"></script>
+    <script>
+        let allProducts = [];
+        function showToast(msg, type='success'){
+            const old = document.querySelector('.admin-toast');
+            if(old) old.remove();
+            const toast = document.createElement('div');
+            toast.className = 'admin-toast';
+            toast.innerHTML = `<i class="fas ${type==='success' ? 'fa-check-circle' : 'fa-exclamation-circle'}"></i> ${msg}`;
+            Object.assign(toast.style, { position:'fixed', bottom:'30px', right:'30px', background: type==='success' ? '#2c3e50' : '#c0392b', color:'white', padding:'12px 24px', borderRadius:'8px', zIndex:'10001', fontFamily:'Montserrat,sans-serif', fontSize:'14px', animation:'slideInRight 0.3s ease', boxShadow:'0 4px 15px rgba(0,0,0,0.2)', display:'flex', alignItems:'center', gap:'10px' });
+            if(!document.querySelector('#toastStyle')){ const s = document.createElement('style'); s.id = 'toastStyle'; s.textContent = '@keyframes slideInRight{from{transform:translateX(100%);opacity:0}to{transform:translateX(0);opacity:1}}.admin-toast{animation:slideInRight 0.3s ease}'; document.head.appendChild(s); }
+            document.body.appendChild(toast);
+            setTimeout(()=>{ toast.style.animation='slideInRight 0.3s reverse'; setTimeout(()=>toast.remove(),300); },3000);
+        }
+        async function loadProducts(){
+            try{
+                const res = await fetch('/api/products');
+                allProducts = await res.json();
+                const container = document.getElementById('products-list');
+                if(!allProducts.length){ container.innerHTML='<div class="empty-state"><i class="fas fa-box-open"></i><p>Нет товаров. Добавьте первый!</p></div>'; return; }
+                container.innerHTML = allProducts.map(p=>`<div class="product-card"><div class="product-image"><img src="${p.image||'images/parfume.jpg'}" alt="${p.name}" onerror="this.src='images/parfume.jpg'">${p.badge?`<span class="product-badge">${p.badge}</span>`:''}<div class="product-actions"><button class="edit-btn" onclick="openEditModal(${p.id})"><i class="fas fa-pencil-alt"></i></button><button class="delete-btn" onclick="deleteProduct(${p.id})"><i class="fas fa-trash-alt"></i></button></div></div><div class="product-info"><span class="product-brand">${p.brand||''}</span><h3 class="product-name">${p.name||''}</h3><div class="product-price">${(p.price||0).toLocaleString()} ₽</div></div></div>`).join('');
+            }catch(e){ console.error(e); }
+        }
+        async function deleteProduct(id){
+            if(confirm('Удалить этот товар?')){
+                const res = await fetch(`/api/products/${id}`, {method:'DELETE'});
+                if(res.ok){ showToast('Товар удален','success'); loadProducts(); }
+                else showToast('Ошибка удаления','error');
+            }
+        }
+        function openEditModal(id){
+            const p = allProducts.find(x=>x.id===id);
+            if(!p) return;
+            document.getElementById('edit_id').value = p.id;
+            document.getElementById('edit_name').value = p.name||'';
+            document.getElementById('edit_brand').value = p.brand||'';
+            document.getElementById('edit_price').value = p.price||'';
+            document.getElementById('edit_image').value = p.image||'';
+            document.getElementById('edit_volume').value = p.volume||'';
+            document.getElementById('edit_description').value = p.description||'';
+            document.getElementById('editModal').classList.add('active');
+        }
+        function closeEditModal(){ document.getElementById('editModal').classList.remove('active'); }
+        document.getElementById('editForm')?.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const id = document.getElementById('edit_id').value;
+            const product = { name: document.getElementById('edit_name').value, brand: document.getElementById('edit_brand').value, price: parseInt(document.getElementById('edit_price').value), image: document.getElementById('edit_image').value, volume: document.getElementById('edit_volume').value, description: document.getElementById('edit_description').value };
+            const res = await fetch(`/api/products/${id}`, {method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify(product)});
+            if(res.ok){ showToast('Товар обновлен','success'); closeEditModal(); loadProducts(); }
+            else showToast('Ошибка обновления','error');
+        });
+        const addForm = document.getElementById('addProductForm');
+        if(addForm) {
+            addForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                let category = '';
+                const genderVal = document.getElementById('gender').value, typeVal = document.getElementById('type').value, tagVal = document.getElementById('tag').value;
+                if(genderVal) category += genderVal;
+                if(typeVal) category += ' ' + typeVal;
+                if(tagVal) category += ' ' + tagVal;
+                category = category.trim();
+                const product = { name: document.getElementById('name').value, brand: document.getElementById('brand').value, price: parseInt(document.getElementById('price').value), image: document.getElementById('image').value, category: category, volume: document.getElementById('volume').value, description: document.getElementById('description').value, top_notes: document.getElementById('top_notes').value, heart_notes: document.getElementById('heart_notes').value, base_notes: document.getElementById('base_notes').value };
+                if(!product.name || !product.brand || !product.price){ showToast('Заполните название, бренд и цену','error'); return; }
+                const btn = this.querySelector('.submit-btn');
+                const original = btn.textContent;
+                btn.textContent = 'Добавление...';
+                btn.disabled = true;
+                const res = await fetch('/api/products', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(product) });
+                if(res.ok){ showToast('Товар успешно добавлен!', 'success'); this.reset(); loadProducts(); document.querySelector('.tab-btn[data-tab="products"]').click(); }
+                else showToast('Ошибка при добавлении товара', 'error');
+                btn.textContent = original;
+                btn.disabled = false;
+            });
+        }
+        async function loadOrders(){
+            try{
+                const res = await fetch('/api/orders');
+                const orders = await res.json();
+                const container = document.getElementById('orders-list');
+                if(!orders.length){ container.innerHTML='<tr><td colspan="7" class="empty-state">Нет заказов</td></tr>'; return; }
+                container.innerHTML = orders.map(o=>`<tr><td>${o.id}</td><td>${o.customer_name||''}</td><td>${o.phone||''}</td><td>${o.email||''}</td><td>${(o.total||0).toLocaleString()} ₽</td><td><span class="status-badge ${o.status}">${o.status==='new'?'Новый':o.status}</span></td><td>${new Date(o.created_at).toLocaleDateString('ru-RU')}</td></tr>`).join('');
+            }catch(e){ console.error(e); }
+        }
+        document.querySelectorAll('.tab-btn').forEach(function(btn) {
+            btn.onclick = function() {
+                document.querySelectorAll('.tab-btn').forEach(function(b){ b.classList.remove('active'); });
+                document.querySelectorAll('.tab-content').forEach(function(c){ c.classList.remove('active'); });
+                btn.classList.add('active');
+                document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+                if(btn.dataset.tab === 'products') loadProducts();
+                if(btn.dataset.tab === 'orders') loadOrders();
+            };
+        });
+        loadProducts();
+    </script>
+</body>
+</html>
