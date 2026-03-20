@@ -1,0 +1,86 @@
+{
+  "7OZNRWH0": {
+    "discount": 10,
+    "valid_until": "2026-06-06T16:59:35.656673",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T16:59:35.656686"
+  },
+  "YRSUJA92": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:20:50.213419",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:20:50.213438"
+  },
+  "ZNP8SSY4": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:30:50.362831",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:30:50.362852"
+  },
+  "7LNE0MX1": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:31:21.997776",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:31:21.997836"
+  },
+  "OLXJS5SD": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:32:02.494850",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:32:02.494867"
+  },
+  "77175PD8": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:33:42.681885",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:33:42.681918"
+  },
+  "Y7VZURNM": {
+    "discount": 10,
+    "valid_until": "2026-06-06T17:34:40.152869",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T17:34:40.152906"
+  },
+  "TCOH9435": {
+    "discount": 10,
+    "valid_until": "2026-06-06T18:42:47.715950",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-03-30T18:42:47.716038"
+  },
+  "B5T3CUBM": {
+    "discount": 10,
+    "valid_until": "2026-06-08T20:46:55.388285",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-04-01T20:46:55.388305"
+  },
+  "O9V3FXD9": {
+    "discount": 10,
+    "valid_until": "2026-06-15T11:48:49.015290",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-04-08T11:48:49.015334"
+  },
+  "IPUOXSAT": {
+    "discount": 10,
+    "valid_until": "2026-06-15T11:50:38.259904",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-04-08T11:50:38.259938"
+  },
+  "8KQ56B2V": {
+    "discount": 10,
+    "valid_until": "2026-06-15T12:08:35.516746",
+    "used": false,
+    "used_by": null,
+    "created_at": "2026-04-08T12:08:35.516783"
+  }
+}

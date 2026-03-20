@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Результат оплаты | Дом Парфюмерии</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="header-placeholder">Загрузка...</div>
+    <div class="container" style="text-align: center; padding: 80px 20px;">
+        <div id="payment-status">
+            <h1>Обработка платежа...</h1>
+            <p>Пожалуйста, подождите</p>
+        </div>
+        <a href="index.html" class="btn-primary" style="margin-top: 30px;">Вернуться на главную</a>
+    </div>
+    <div id="footer-placeholder">Загрузка...</div>
+    <script src="js/include.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const orderId = urlParams.get('order_id');
+            
+            setTimeout(function() {
+                document.getElementById('payment-status').innerHTML = `
+                    <h1 style="color: #4caf50;">✅ Спасибо за заказ!</h1>
+                    <p>Ваш заказ №${orderId} оформлен. Мы свяжемся с вами для подтверждения.</p>
+                    <p>Если вы оплачивали картой, статус платежа проверим в ближайшее время.</p>
+                `;
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
