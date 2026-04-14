@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+flaskenv/
+tmp/
+.DS_Store
+frontend/.DS_Store
+app.log
